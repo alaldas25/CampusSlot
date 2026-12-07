@@ -1,0 +1,14 @@
+{
+  "name": "campusslot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CampusSlot — Smart Campus Classroom & Lab Booking System (Vercel Serverless + Static Frontend)",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "node scripts/sync-public.mjs",
+    "dev": "node scripts/dev-server.mjs",
+    "test:vercel": "node scripts/verify-vercel.mjs"
+  }
+}

@@ -1,0 +1,12 @@
+"Mandatory/Elective, Course Name, Course Code, Instructor, Credits, Acronym, Monday Time$Venue, Tuesday Time$Venue, Wednesday Time$Venue, Thursday Time$Venue, Friday Time$Venue, Saturday Time$Venue, Tut Day$Time$Venue, Lab Day$Time$Venue"
+
+"Mandatory, Object Oriented Programming, PCC-CS-503, Olivia Jana (OJ), 4, OOP, -, -, 12:00PM-12:50PM$Unassigned, 9:30AM-10:20AM$Unassigned, 10:20AM-11:10AM$Unassigned, 1:40PM-2:30PM$Unassigned, -, -"
+"Mandatory, Operating System, PCC-CS-502, Ratul Kumar Majumdar (RKM), 4, OS, -, 12:00PM-12:50PM$Unassigned, 11:10AM-12:00PM$Unassigned, -, 11:10AM-12:00PM$Unassigned, 9:30AM-10:20AM$Unassigned, -, -"
+"Elective, Artificial Intelligence, PEC-IT-501B, Ramiz Raja (RR), 4, AI, -, -, 10:20AM-11:10AM$Unassigned, 11:10AM-12:00PM$Unassigned, 12:00PM-12:50PM$Unassigned, 2:30PM-3:20PM$Unassigned, -, -"
+"Mandatory, Compiler Design, PCC-CS-501, Kamini Kamchan (KK), 4, CD, -, 11:10AM-12:00PM$Unassigned, -, 12:00PM-12:50PM$Unassigned, 9:30AM-10:20AM$Unassigned, 11:10AM-12:00PM$Unassigned, -, -"
+"Mandatory, Software Engineering, ESC-501, Bidisha Roy (BR), 4, SE, -, 10:20AM-11:10AM$Unassigned, 9:30AM-10:20AM$Unassigned, 10:20AM-11:10AM$Unassigned, -, 10:20AM-11:10AM$Unassigned, -, -"
+"Mandatory, Introduction to Industrial Management, HSMC-501, Saswata Mukherjee (SM), 3, IIM, -, 9:30AM-10:20AM$Unassigned, 1:40PM-2:30PM$Unassigned, 2:30PM-3:20PM$Unassigned, -, -, -, -"
+"Mandatory, Constitution of India, MC-CS 501, Aarif Ansari (AA), 0, CoI, -, -, -, 4:10PM-5:20PM$Unassigned, -, 12:00PM-12:50PM$Unassigned; 3:20PM-4:10PM$Unassigned, -, -"
+"Mandatory, Operating System Lab, PCC-CS-592, Ratul Kumar Majumdar (RKM), 2, OSL, -, -, -, -, -, -, -, 2$2:30PM-5:20PM$Unassigned"
+"Mandatory, Object Oriented Programming Lab, PCC-CS-593, Olivia Jana (OJ), 2, OOPL, -, -, -, -, -, -, -, 3$2:30PM-5:20PM$Unassigned"
+"Mandatory, Software Engineering Lab, ESC-591, Bidisha Roy (BR), 2, SEL, -, -, -, -, -, -, -, 5$2:30PM-5:20PM$Unassigned"

@@ -1,0 +1,15 @@
+# Exclude desktop Java compilation artifacts and local binary data from Vercel bundle
+bin/
+src/*.java
+src/AdminList
+src/FacultyList
+src/StudentList
+src/RoomBookedList
+src/RoomRequestList
+src/BookingHistoryList
+src/Monsoon2017_Course_info
+src/apple-ui.css
+*.pdf
+_config.yml
+.vscode/
+.vercel/

@@ -1,0 +1,871 @@
+.root {
+    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    -fx-background-color: #F4F6FA;
+}
+
+.apple-canvas {
+    -fx-background-color: #FFFFFF;
+}
+
+.apple-page-section {
+    -fx-background-color: transparent;
+    -fx-padding: 0 0 18 0;
+}
+
+.apple-card {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-border-color: #DCE2EC;
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(gaussian, rgba(18, 38, 74, 0.07), 22, 0.08, 0, 5);
+}
+
+.apple-glass-card {
+    -fx-background-color: rgba(255, 255, 255, 0.96);
+    -fx-background-radius: 16;
+    -fx-border-radius: 16;
+    -fx-border-color: #1E4FA3 rgba(30, 79, 163, 0.18) rgba(30, 79, 163, 0.18) rgba(30, 79, 163, 0.18);
+    -fx-border-width: 4 1.5 1.5 1.5;
+    -fx-effect: dropshadow(gaussian, rgba(12, 26, 56, 0.28), 36, 0.14, 0, 12);
+}
+
+.apple-sidebar {
+    -fx-background-color: #F4F6FA;
+    -fx-border-color: transparent #DCE2EC transparent transparent;
+    -fx-border-width: 0 1 0 0;
+}
+
+.apple-topbar {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #1E4FA3 transparent #DCE2EC transparent;
+    -fx-border-width: 3 0 1 0;
+}
+
+.apple-badge {
+    -fx-background-color: rgba(242, 177, 52, 0.20);
+    -fx-text-fill: #744B00;
+    -fx-background-radius: 999;
+    -fx-border-color: rgba(242, 177, 52, 0.50);
+    -fx-border-radius: 999;
+    -fx-border-width: 1;
+    -fx-padding: 5 12 5 12;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+.apple-clock-btn {
+    -fx-background-color: #F4F6FA;
+    -fx-text-fill: #222222;
+    -fx-background-radius: 999;
+    -fx-border-color: #D2DAE6;
+    -fx-border-radius: 999;
+    -fx-border-width: 1;
+    -fx-padding: 7 14 7 14;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.apple-clock-btn:hover {
+    -fx-background-color: #E8EDF5;
+}
+
+.apple-calendar-popup {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 14;
+    -fx-border-radius: 14;
+    -fx-border-color: #1E4FA3 #DCE2EC #DCE2EC #DCE2EC;
+    -fx-border-width: 3 1 1 1;
+    -fx-effect: dropshadow(gaussian, rgba(12, 26, 56, 0.22), 28, 0.12, 0, 8);
+}
+
+.apple-cal-today {
+    -fx-background-color: #1E4FA3;
+    -fx-text-fill: #FFFFFF;
+    -fx-background-radius: 999;
+    -fx-font-weight: bold;
+}
+
+.apple-cal-day {
+    -fx-background-color: transparent;
+    -fx-text-fill: #222222;
+    -fx-background-radius: 999;
+}
+
+.apple-cal-day:hover {
+    -fx-background-color: #F4F6FA;
+}
+
+.apple-role-pill {
+    -fx-background-color: rgba(30, 79, 163, 0.11);
+    -fx-text-fill: #1E4FA3;
+    -fx-background-radius: 999;
+    -fx-padding: 2 10 2 10;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+.apple-avatar {
+    -fx-background-color: linear-gradient(to bottom right, #1E4FA3, #143570);
+    -fx-background-radius: 999;
+    -fx-border-color: rgba(242, 177, 52, 0.72);
+    -fx-border-radius: 999;
+    -fx-border-width: 2;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.apple-title-xl {
+    -fx-text-fill: #222222;
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+}
+
+.apple-title-lg {
+    -fx-text-fill: #222222;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.apple-title-md {
+    -fx-text-fill: #1E4FA3;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.apple-subtitle {
+    -fx-text-fill: #4E5868;
+    -fx-font-size: 14px;
+}
+
+.apple-field-label {
+    -fx-text-fill: #333333;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.apple-kv-key {
+    -fx-text-fill: #505A68;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.apple-kv-val {
+    -fx-text-fill: #222222;
+    -fx-font-size: 15px;
+}
+
+.apple-primary-btn {
+    -fx-background-color: #F2B134;
+    -fx-text-fill: #152238;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-padding: 10 22 10 22;
+    -fx-cursor: hand;
+}
+
+.apple-primary-btn:hover {
+    -fx-background-color: #E0A020;
+}
+
+.apple-primary-btn:pressed {
+    -fx-background-color: #CC8F18;
+}
+
+.apple-secondary-btn {
+    -fx-background-color: #F4F6FA;
+    -fx-text-fill: #1E4FA3;
+    -fx-border-color: #C8D3E4;
+    -fx-border-radius: 8;
+    -fx-border-width: 1;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-padding: 10 22 10 22;
+    -fx-cursor: hand;
+}
+
+.apple-secondary-btn:hover {
+    -fx-background-color: #E6EBF3;
+}
+
+.apple-danger-btn {
+    -fx-background-color: #C9302C;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-padding: 10 22 10 22;
+    -fx-cursor: hand;
+}
+
+.apple-danger-btn:hover {
+    -fx-background-color: #AC2622;
+}
+
+.apple-success-btn {
+    -fx-background-color: #1E7E48;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-padding: 10 22 10 22;
+    -fx-cursor: hand;
+}
+
+.apple-success-btn:hover {
+    -fx-background-color: #17663A;
+}
+
+.apple-ghost-btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: #1E4FA3;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-padding: 6 12 6 12;
+    -fx-cursor: hand;
+}
+
+.apple-ghost-btn:hover {
+    -fx-background-color: rgba(30, 79, 163, 0.10);
+}
+
+.sidebar-btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: #333333;
+    -fx-font-size: 14px;
+    -fx-font-weight: normal;
+    -fx-background-radius: 8;
+    -fx-padding: 10 14 10 14;
+    -fx-alignment: CENTER_LEFT;
+    -fx-content-display: LEFT;
+    -fx-graphic-text-gap: 10;
+    -fx-cursor: hand;
+}
+
+.sidebar-btn:hover {
+    -fx-background-color: rgba(30, 79, 163, 0.08);
+}
+
+.sidebar-btn-active {
+    -fx-background-color: #1E4FA3;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-border-color: transparent transparent transparent #F2B134;
+    -fx-border-width: 0 0 0 3;
+    -fx-padding: 10 14 10 14;
+    -fx-alignment: CENTER_LEFT;
+    -fx-content-display: LEFT;
+    -fx-graphic-text-gap: 10;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(30, 79, 163, 0.22), 10, 0, 0, 2);
+}
+
+.sidebar-btn-active:hover {
+    -fx-background-color: #173E82;
+}
+
+.apple-scroll {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+    -fx-border-width: 0;
+}
+
+.apple-scroll > .viewport {
+    -fx-background-color: transparent;
+}
+
+.compact-tab-scroll {
+    -fx-background-color: #F4F6FA;
+    -fx-background: #F4F6FA;
+    -fx-border-color: transparent transparent #DCE2EC transparent;
+    -fx-border-width: 0 0 1 0;
+}
+
+.compact-tab-scroll > .viewport {
+    -fx-background-color: #F4F6FA;
+}
+
+.compact-tab-btn {
+    -fx-background-color: #FFFFFF;
+    -fx-text-fill: #333333;
+    -fx-border-color: #DCE2EC;
+    -fx-border-radius: 999;
+    -fx-border-width: 1;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 999;
+    -fx-padding: 7 14 7 14;
+    -fx-alignment: CENTER;
+    -fx-graphic-text-gap: 6;
+    -fx-cursor: hand;
+}
+
+.compact-tab-btn:hover {
+    -fx-background-color: #E8EDF5;
+}
+
+.compact-tab-btn-active {
+    -fx-background-color: #1E4FA3;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 999;
+    -fx-padding: 8 14 8 14;
+    -fx-alignment: CENTER;
+    -fx-graphic-text-gap: 6;
+    -fx-cursor: hand;
+}
+
+.apple-input.text-field,
+.apple-input.password-field {
+    -fx-background-color: #FFFFFF;
+    -fx-text-fill: #222222;
+    -fx-prompt-text-fill: #626D7E;
+    -fx-font-size: 14px;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-color: #C6CFDC;
+    -fx-border-width: 1;
+    -fx-padding: 10 14 10 14;
+}
+
+.apple-input.text-field:focused,
+.apple-input.password-field:focused {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #1E4FA3;
+    -fx-border-width: 1.5;
+    -fx-effect: dropshadow(gaussian, rgba(30, 79, 163, 0.20), 8, 0, 0, 0);
+}
+
+.apple-combo.combo-box {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-color: #C6CFDC;
+    -fx-border-width: 1;
+    -fx-padding: 4 8 4 8;
+    -fx-font-size: 14px;
+}
+
+.apple-combo.combo-box:focused,
+.apple-combo.combo-box:showing {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #1E4FA3;
+    -fx-border-width: 1.5;
+}
+
+.apple-combo .list-cell {
+    -fx-text-fill: #222222;
+    -fx-font-size: 14px;
+}
+
+.apple-combo .combo-box-popup .list-view {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-color: #DCE2EC;
+    -fx-effect: dropshadow(gaussian, rgba(18, 38, 74, 0.14), 18, 0, 0, 6);
+}
+
+.apple-combo .combo-box-popup .list-cell:hover,
+.apple-combo .combo-box-popup .list-cell:selected {
+    -fx-background-color: #EDF2FA;
+    -fx-text-fill: #1E4FA3;
+}
+
+.apple-datepicker.date-picker {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-color: #C6CFDC;
+    -fx-border-width: 1;
+}
+
+.apple-datepicker.date-picker > .text-field {
+    -fx-background-color: transparent;
+    -fx-text-fill: #222222;
+    -fx-prompt-text-fill: #626D7E;
+    -fx-font-size: 14px;
+    -fx-padding: 9 12 9 12;
+}
+
+.apple-datepicker.date-picker > .arrow-button {
+    -fx-background-color: transparent;
+    -fx-cursor: hand;
+}
+
+.apple-datepicker.date-picker:focused {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #1E4FA3;
+    -fx-border-width: 1.5;
+}
+
+.status-pill-info {
+    -fx-background-color: #EEF3FB;
+    -fx-text-fill: #1E4FA3;
+    -fx-background-radius: 8;
+    -fx-padding: 9 14 9 14;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.status-pill-success {
+    -fx-background-color: #EAF6EF;
+    -fx-text-fill: #166534;
+    -fx-background-radius: 8;
+    -fx-padding: 9 14 9 14;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.status-pill-error {
+    -fx-background-color: #FDF0F0;
+    -fx-text-fill: #B42318;
+    -fx-background-radius: 8;
+    -fx-padding: 9 14 9 14;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.apple-table.table-view {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-color: #DCE2EC;
+    -fx-border-width: 1;
+    -fx-padding: 4;
+}
+
+.apple-table.table-view .column-header-background {
+    -fx-background-color: #F4F6FA;
+    -fx-background-radius: 8 8 0 0;
+    -fx-border-color: transparent transparent #DCE2EC transparent;
+    -fx-border-width: 0 0 1 0;
+}
+
+.apple-table.table-view .column-header,
+.apple-table.table-view .filler {
+    -fx-background-color: transparent;
+    -fx-size: 40;
+}
+
+.apple-table.table-view .column-header .label {
+    -fx-text-fill: #333333;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 0 10 0 10;
+}
+
+.apple-table.table-view .table-row-cell {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: transparent transparent #EDF0F5 transparent;
+    -fx-border-width: 0 0 1 0;
+    -fx-padding: 4 0 4 0;
+}
+
+.apple-table.table-view .table-row-cell:odd {
+    -fx-background-color: #F8FAFC;
+}
+
+.apple-table.table-view .table-row-cell:hover {
+    -fx-background-color: #EDF2FA;
+}
+
+.apple-table.table-view .table-row-cell:selected {
+    -fx-background-color: #E1EBF9;
+}
+
+.apple-table.table-view .table-cell {
+    -fx-text-fill: #222222;
+    -fx-font-size: 13px;
+    -fx-padding: 8 10 8 10;
+    -fx-alignment: CENTER_LEFT;
+}
+
+.apple-table.table-view .table-row-cell:selected .table-cell {
+    -fx-text-fill: #222222;
+}
+
+.apple-table.table-view .scroll-bar:vertical,
+.apple-table.table-view .scroll-bar:horizontal {
+    -fx-background-color: transparent;
+}
+
+.apple-table.table-view .scroll-bar .thumb {
+    -fx-background-color: rgba(30, 79, 163, 0.22);
+    -fx-background-radius: 999;
+}
+
+.apple-table.table-view .scroll-bar .thumb:hover {
+    -fx-background-color: rgba(30, 79, 163, 0.36);
+}
+
+.apple-sidebar-username {
+    -fx-text-fill: #222222;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.apple-divider {
+    -fx-background-color: #E6EBF2;
+}
+
+.apple-cal-dow {
+    -fx-text-fill: #626D7E;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+.apple-cal-foot {
+    -fx-text-fill: #1E4FA3;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.apple-table-text {
+    -fx-fill: #222222;
+    -fx-font-size: 13px;
+}
+
+.apple-theme-toggle {
+    -fx-background-color: #F4F6FA;
+    -fx-background-radius: 999;
+    -fx-border-color: #D2DAE6;
+    -fx-border-radius: 999;
+    -fx-border-width: 1;
+    -fx-padding: 0;
+    -fx-alignment: CENTER;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.apple-theme-toggle:hover {
+    -fx-background-color: #E8EDF5;
+}
+
+.apple-theme-toggle-light {
+    -fx-text-fill: #1E4FA3;
+}
+
+.apple-theme-toggle-dark {
+    -fx-text-fill: #F2B134;
+}
+
+.apple-back-btn {
+    -fx-background-color: #F4F6FA;
+    -fx-text-fill: #1E4FA3;
+    -fx-background-radius: 8;
+    -fx-border-color: #C8D3E4;
+    -fx-border-radius: 8;
+    -fx-border-width: 1;
+    -fx-padding: 6 12 6 12;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.apple-back-btn:hover {
+    -fx-background-color: #E6EBF3;
+}
+
+/* ========================
+   DARK THEME (.apple-dark)
+   ======================== */
+.apple-dark.root,
+.apple-dark {
+    -fx-background-color: #0B1220;
+}
+
+.apple-dark .apple-canvas {
+    -fx-background-color: #10192B;
+}
+
+.apple-dark .apple-card {
+    -fx-background-color: #162138;
+    -fx-border-color: #283754;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.36), 24, 0.12, 0, 6);
+}
+
+.apple-dark .apple-glass-card {
+    -fx-background-color: rgba(18, 28, 48, 0.92);
+    -fx-border-color: #2F6AD0 rgba(127, 178, 255, 0.22) rgba(127, 178, 255, 0.22) rgba(127, 178, 255, 0.22);
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.56), 38, 0.16, 0, 12);
+}
+
+.apple-dark .apple-sidebar {
+    -fx-background-color: #0F1728;
+    -fx-border-color: transparent #283754 transparent transparent;
+}
+
+.apple-dark .apple-topbar {
+    -fx-background-color: #10192B;
+    -fx-border-color: #2F6AD0 transparent #283754 transparent;
+}
+
+.apple-dark .apple-sidebar-username {
+    -fx-text-fill: #F4F6FA;
+}
+
+.apple-dark .apple-divider {
+    -fx-background-color: #23314C;
+}
+
+.apple-dark .apple-clock-btn {
+    -fx-background-color: #1B2842;
+    -fx-text-fill: #F4F6FA;
+    -fx-border-color: #34476B;
+}
+
+.apple-dark .apple-back-btn {
+    -fx-background-color: #1B2842;
+    -fx-text-fill: #8CB8FF;
+    -fx-border-color: #34476B;
+}
+
+.apple-dark .apple-back-btn:hover {
+    -fx-background-color: #253657;
+}
+
+.apple-dark .apple-theme-toggle {
+    -fx-background-color: #1B2842;
+    -fx-text-fill: #F2B134;
+    -fx-border-color: #34476B;
+}
+
+.apple-dark .apple-clock-btn:hover,
+.apple-dark .apple-theme-toggle:hover {
+    -fx-background-color: #253657;
+}
+
+.apple-dark.apple-calendar-popup,
+.apple-dark .apple-calendar-popup {
+    -fx-background-color: #162138;
+    -fx-border-color: #2F6AD0 #283754 #283754 #283754;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.50), 28, 0.16, 0, 8);
+}
+
+.apple-dark .apple-cal-day {
+    -fx-text-fill: #F4F6FA;
+}
+
+.apple-dark .apple-cal-day:hover {
+    -fx-background-color: #21304E;
+}
+
+.apple-dark .apple-cal-dow {
+    -fx-text-fill: #94A2B8;
+}
+
+.apple-dark .apple-cal-foot,
+.apple-dark .apple-title-md {
+    -fx-text-fill: #8CB8FF;
+}
+
+.apple-dark .apple-badge {
+    -fx-background-color: rgba(242, 177, 52, 0.20);
+    -fx-text-fill: #F7CA6E;
+    -fx-border-color: rgba(242, 177, 52, 0.48);
+}
+
+.apple-dark .apple-role-pill {
+    -fx-background-color: rgba(47, 106, 208, 0.22);
+    -fx-text-fill: #8CB8FF;
+}
+
+.apple-dark .apple-title-xl,
+.apple-dark .apple-title-lg,
+.apple-dark .apple-kv-val {
+    -fx-text-fill: #F4F6FA;
+}
+
+.apple-dark .apple-subtitle,
+.apple-dark .apple-kv-key {
+    -fx-text-fill: #B2BDCE;
+}
+
+.apple-dark .apple-field-label {
+    -fx-text-fill: #DCE3EE;
+}
+
+.apple-dark .apple-secondary-btn {
+    -fx-background-color: #1B2842;
+    -fx-text-fill: #E5ECF6;
+    -fx-border-color: #34476B;
+}
+
+.apple-dark .apple-secondary-btn:hover {
+    -fx-background-color: #253657;
+}
+
+.apple-dark .apple-ghost-btn {
+    -fx-text-fill: #8CB8FF;
+}
+
+.apple-dark .apple-ghost-btn:hover {
+    -fx-background-color: rgba(47, 106, 208, 0.18);
+}
+
+.apple-dark .sidebar-btn {
+    -fx-text-fill: #DCE3EE;
+}
+
+.apple-dark .sidebar-btn:hover {
+    -fx-background-color: rgba(127, 178, 255, 0.10);
+}
+
+.apple-dark .sidebar-btn-active,
+.apple-dark .compact-tab-btn-active,
+.apple-dark .apple-cal-today {
+    -fx-background-color: #2F6AD0;
+    -fx-text-fill: #FFFFFF;
+}
+
+.apple-dark .compact-tab-scroll,
+.apple-dark .compact-tab-scroll > .viewport {
+    -fx-background-color: #0F1728;
+    -fx-background: #0F1728;
+    -fx-border-color: transparent transparent #283754 transparent;
+}
+
+.apple-dark .compact-tab-btn {
+    -fx-background-color: #1B2842;
+    -fx-text-fill: #DCE3EE;
+    -fx-border-color: #34476B;
+}
+
+.apple-dark .compact-tab-btn:hover {
+    -fx-background-color: #253657;
+}
+
+.apple-dark .apple-input.text-field,
+.apple-dark .apple-input.password-field {
+    -fx-background-color: #1B2842;
+    -fx-text-fill: #F4F6FA;
+    -fx-prompt-text-fill: #94A2B8;
+    -fx-border-color: #34476B;
+}
+
+.apple-dark .apple-input.text-field:focused,
+.apple-dark .apple-input.password-field:focused {
+    -fx-background-color: #21304E;
+    -fx-border-color: #2F6AD0;
+}
+
+.apple-dark .apple-combo.combo-box {
+    -fx-background-color: #1B2842;
+    -fx-border-color: #34476B;
+}
+
+.apple-dark .apple-combo.combo-box:focused,
+.apple-dark .apple-combo.combo-box:showing {
+    -fx-background-color: #21304E;
+    -fx-border-color: #2F6AD0;
+}
+
+.apple-dark .apple-combo .list-cell {
+    -fx-text-fill: #F4F6FA;
+    -fx-background-color: transparent;
+}
+
+.apple-dark .apple-combo .combo-box-popup .list-view {
+    -fx-background-color: #162138;
+    -fx-border-color: #283754;
+}
+
+.apple-dark .apple-combo .combo-box-popup .list-cell {
+    -fx-background-color: #162138;
+    -fx-text-fill: #F4F6FA;
+}
+
+.apple-dark .apple-combo .combo-box-popup .list-cell:hover,
+.apple-dark .apple-combo .combo-box-popup .list-cell:selected {
+    -fx-background-color: #21304E;
+    -fx-text-fill: #8CB8FF;
+}
+
+.apple-dark .apple-datepicker.date-picker {
+    -fx-background-color: #1B2842;
+    -fx-border-color: #34476B;
+}
+
+.apple-dark .apple-datepicker.date-picker > .text-field {
+    -fx-text-fill: #F4F6FA;
+    -fx-prompt-text-fill: #94A2B8;
+}
+
+.apple-dark .apple-datepicker.date-picker:focused {
+    -fx-background-color: #21304E;
+    -fx-border-color: #2F6AD0;
+}
+
+.apple-dark .status-pill-info {
+    -fx-background-color: rgba(47, 106, 208, 0.22);
+    -fx-text-fill: #9AC2FF;
+}
+
+.apple-dark .status-pill-success {
+    -fx-background-color: rgba(34, 154, 88, 0.20);
+    -fx-text-fill: #7CE3A6;
+}
+
+.apple-dark .status-pill-error {
+    -fx-background-color: rgba(217, 72, 68, 0.20);
+    -fx-text-fill: #FF9994;
+}
+
+.apple-dark .apple-table.table-view {
+    -fx-background-color: #162138;
+    -fx-border-color: #283754;
+}
+
+.apple-dark .apple-table.table-view .column-header-background {
+    -fx-background-color: #1B2842;
+    -fx-border-color: transparent transparent #283754 transparent;
+}
+
+.apple-dark .apple-table.table-view .column-header .label {
+    -fx-text-fill: #B2BDCE;
+}
+
+.apple-dark .apple-table.table-view .table-row-cell {
+    -fx-background-color: #162138;
+    -fx-border-color: transparent transparent #202C45 transparent;
+}
+
+.apple-dark .apple-table.table-view .table-row-cell:odd {
+    -fx-background-color: #131D31;
+}
+
+.apple-dark .apple-table.table-view .table-row-cell:hover {
+    -fx-background-color: #21304E;
+}
+
+.apple-dark .apple-table.table-view .table-row-cell:selected {
+    -fx-background-color: rgba(47, 106, 208, 0.26);
+}
+
+.apple-dark .apple-table.table-view .table-cell,
+.apple-dark .apple-table.table-view .table-row-cell:selected .table-cell {
+    -fx-text-fill: #F4F6FA;
+}
+
+.apple-dark .apple-table-text {
+    -fx-fill: #F4F6FA;
+}
+
+.apple-dark .apple-table.table-view .scroll-bar .thumb {
+    -fx-background-color: rgba(140, 184, 255, 0.24);
+}
+
+.apple-dark .apple-table.table-view .scroll-bar .thumb:hover {
+    -fx-background-color: rgba(140, 184, 255, 0.40);
+}

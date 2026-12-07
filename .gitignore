@@ -1,0 +1,19 @@
+.vercel/
+node_modules/
+.env
+.env.local
+.env.*.local
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+
+# Compiled Java output and local serialized account/runtime files
+bin/
+src/AdminList
+src/FacultyList
+src/StudentList
+src/RoomBookedList
+src/RoomRequestList
+src/BookingHistoryList
+src/Monsoon2017_Course_info
