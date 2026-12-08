@@ -3,7 +3,7 @@ Smart Campus Classroom & Laboratory Booking System
 
 **CampusSlot** is a dual-runtime academic space scheduling, live conflict-checking, and course timetable management platform designed for **HODs**, **Faculty**, and **Students**.
 
-Live Link - https://campusslot-mu.vercel.app/#home
+Live Link - [https://campusslot-mu.vercel.app](https://campusslot-mu.vercel.app/)
 
 GitHub repo - https://github.com/alaldas25/CampusSlot
 ---
