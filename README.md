@@ -1,4 +1,5 @@
-# CampusSlot — Smart Campus Classroom & Laboratory Booking System
+# CampusSlot 
+Smart Campus Classroom & Laboratory Booking System
 
 **CampusSlot** is a dual-runtime academic space scheduling, live conflict-checking, and course timetable management platform designed for **HODs**, **Faculty**, and **Students**.
 
