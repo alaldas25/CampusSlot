@@ -3,10 +3,8 @@ Smart Campus Classroom & Laboratory Booking System
 
 **CampusSlot** is a dual-runtime academic space scheduling, live conflict-checking, and course timetable management platform designed for **HODs**, **Faculty**, and **Students**.
 
-It runs seamlessly in two environments backed by a shared web frontend (`src/web/`) and identical API contracts:
-1. **Desktop + Embedded Web Portal (Java 8 / JavaFX)**: Desktop application in [src/RoomBooking.java](src/RoomBooking.java) with an embedded HTTP REST + static server in [src/WebPortal.java](src/WebPortal.java) listening on port `8080`.
-2. **Cloud / Serverless Web Portal (Vercel + Node.js)**: Zero-dependency Node.js serverless backend in [api/index.js](api/index.js) paired with static edge assets synced into `public/` via [vercel.json](vercel.json).
-
+Live Link - https://campusslot-mu.vercel.app/#home
+GitHub repo - https://github.com/alaldas25/CampusSlot
 ---
 
 ## Table of Contents
