@@ -1,9 +1,7 @@
 # ClassRoom Booking Portal
 
-### Author
-Ritu Kumari
 ### For
-Advanced Programming (CSE201) at IIIT-D
+Object Oriented Programming ( PCC-CS-503 ) at BCET
 
 ### Languages Used
 Java, JavaFX
